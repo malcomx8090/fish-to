@@ -15,7 +15,7 @@ import Link from "next/link"
 export default function ProfilePage() {
   // Mock user data
   const user = {
-    name: "أحمد محمد علي",
+    name: "  محمد علي",
     email: "ahmed@example.com",
     phone: "+20 123 456 789",
     joinDate: "يناير 2024",
